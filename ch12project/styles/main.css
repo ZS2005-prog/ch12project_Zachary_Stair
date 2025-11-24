@@ -1,0 +1,19 @@
+body {
+    background-color: aquamarine;
+    font-family: Arial, Helvetica, sans-serif;
+}
+input[type="email"], input[type="submit"] {
+    padding: 5px;
+    margin: 10px 1;
+    border: 2px solid #03e60e;
+    border-radius: 2px;
+}
+input[type="submit"] {
+    background-color: bisque;
+    color: beige;
+    cursor: pointer;
+}
+.message {
+    color: brown;
+    margin: 5px;
+}
